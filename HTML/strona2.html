@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <title>Kontakt</title><!--nie zalogowany-->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="obrazki/ikona.png">
+    <link rel="stylesheet" href="style/style.css">
+    <script src="skrytpy.js"></script>
+
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="menu">Przeglądaj nieruchomości</a>
+            <a href="strona1.html" class="menu">Porady</a>
+            <a href="strona2.html" class="menu">Kontakt</a>
+            <a href="strona3.html" class="menu">Zaloguj się</a>
+        </nav>
+
+        <h1>Biuro nieruchomości Simson</h1>
+    </header>
+    <main>
+        <h2 id="kont">Skontaktuj się z nami!</h2>
+        <div class="Kontakt-container">
+            <div class="formularz">
+                <h2> Formularz kontaktowy</h2>
+                <form action="#" method="get" id="formularzKontaktowy">
+
+                    <label for="imie">Imię i nazwisko:</label>
+                    <input id="imie" type="text" placeholder="imie i nazwisko" spellcheck="false" required>
+                    <label for="email">Email:</label>
+                    <input id="email" type="email" spellcheck="false" placeholder="email" required>
+                    <label for="tel">Numer telefonu:</label>
+                    <input type="tel" name="numer_tel" id="tel" spellcheck="false" placeholder="numer telefonu" required maxlength="9">
+                    <label for="text">Opisz swój problem:</label>
+                    <textarea id="text" type="text" spellcheck="True" placeholder="Jaki jest twój problem?"></textarea>
+                    <input id="wyslij" type="submit" value="Wyślij">
+                </form>
+
+            </div>
+            <div class="info-dodatkowe">
+                <!-- dodaj tutaj tabele, która będzie pokazywałą godziny otwarcia biura-->
+                <div class="tabela-godziny">
+                    <h2>Godziny otwarcia biura</h2>
+                    <table>
+                        <tr>
+                            <th>Dzień</th>
+                            <th>Godziny</th>
+                        </tr>
+                        <tr>
+                            <td>Poniedziałek</td>
+                            <td>8:00 - 16:00</td>
+                        </tr>
+                        <tr>
+                            <td>Wtorek</td>
+                            <td>9:00 - 17:00</td>
+                        </tr>
+                        <tr>
+                            <td>Środa</td>
+                            <td>8:00 - 16:00</td>
+                        </tr>
+                        <tr>
+                            <td>Czwartek</td>
+                            <td>10:00 - 18:00</td>
+                        </tr>
+                        <tr>
+                            <td>Piątek</td>
+                            <td>8:00 - 16:00</td>
+                        </tr>
+                        <tr>
+                            <td>Sobota</td>
+                            <td>10:00 - 14:00</td>
+                        </tr>
+                        <tr>
+                            <td>Niedziela</td>
+                            <td>Zamknięte</td>
+                        </tr>
+                    </table>
+
+                </div>
+                <div class="specifikacja-projektowe">
+                    <a href="dokumentacja-projektowa.pdf" target="_blank">Pobierz specyfikację projektową</a>
+
+                </div>
+                <div class="informacje">
+                    <p>Używna przeglądarka: Chrome Wersja 143.0.7499.170 (Oficjalna wersja) (64-bitowa) </p>
+
+
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="stopka">
+        <h3>Skontaktuj się z nami</h3>
+        <div class="dane">
+            <p><strong>Weronika Kusideł</strong><br>
+                nr. Indeksu: -----<br>
+                Informatyka ekonomiczna: II rok gr. II <br>
+                Projektowanie serwisów internetowych<br>
+                Używna przeglądarka: Chrome Wersja 143.0.7499.170 (Oficjalna wersja) (64-bitowa)
+            </p>
+            <a href="dokumentacja-projektowa.pdf" target="_blank" >Pobierz specyfikację projektową</a>
+
+
+        </div>
+    </footer>
+
+
+
+</body>
+
+</html>

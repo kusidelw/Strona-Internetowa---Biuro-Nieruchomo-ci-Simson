@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <title>Przeglądaj nieruchomości</title><!--nie zalogowany-->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="obrazki/ikona.png">
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script src="skrypty/skrytpy.js"></script>
+
+</head>
+
+<body>
+    <header>
+        <nav>
+
+            <a href="index.html" class="menu">Przeglądaj nieruchomości</a>
+            <a href="strona1.html" class="menu">Porady</a>
+            <a href="strona2.html" class="menu">Kontakt</a>
+            <a href="strona3.html" class="menu">Zaloguj się</a>
+        </nav>
+
+        <h1>Biuro nieruchomości Simson</h1>
+    </header>
+
+    <main>
+        <div class="opis">
+            <h2> O nas</h2>
+            <p>Sprzedaż domów i mieszkań to nasza specjalność. Znajdziesz u nas swoje wymarzone lokum. Codziennie pomagamy dziesiątkom klientów w transakcjach wynajmu, kupna i sprzedaży mieszkań.Sprzedaż i kupno domu często wiąże się z długim i męczącym procesem.Od tego jesteśmy właśnie my. Pomagamy z przygotowaniem nieruchomości na sprzedaż, pokazujemy ją potencjalnym klientom.Podczas procesu spredaży, jaki i kupna mieszkania zajmujemy się całą papierologią i kwestiami formalnymi.Pomagamy w procesie wynajmu i przygotowujemy umowę dla właściciela.</p>
+        </div>
+
+
+        <div class="mieszkania">
+             <div class="karta_nieruchomosci">
+
+                
+
+                <div class="slider-container">
+                    <div class="zdjcia_nieruchomosci">
+                        <div class="mySlides fade aktywny">
+                            <img src="obrazki/dom1.1.jpg" alt="Widok 1">
+                        </div>
+                        <div class="mySlides fade">
+                            <img src="obrazki/dom1.2.jpg" alt="Widok 2">
+                        </div>
+                        <div class="mySlides fade">
+                            <img src="obrazki/dom1.3.jpg" alt="Widok 3">
+                        </div>
+                        <div class="mySlides fade">
+                            <img src="obrazki/dom1.4.jpg" alt="Widok 4">
+                        </div>
+
+                        <a class="prev" onclick="plusSlides(this, -1)">&#10094;</a>
+                        <a class="next" onclick="plusSlides(this, 1)">&#10095;</a>
+                    </div>
+                </div>
+            
+            <div class="zawartosc_karty">
+                <h3>Rezydencja Pod Dębami</h3>
+                <p>Luksusowy dom wolnostojący dla wymagającej rodziny. Przestronny salon z kominkiem, gabinet oraz duży, zagospodarowany ogród ze starodrzewem. Idealna cisza.</p>
+                <p class="cena">Cena: <strong>1 350 000 PLN</strong></p>
+                <!-- tu dodać ikonki z liczbą pokoi i metrażem-->
+                <div class="ikonki">
+                    <span><i class="fa-solid fa-vector-square"></i> 203 m²</span>
+                    <span><i class="fa-solid fa-door-open"></i> 9 pokojów</span>
+                    <span><i class="fa-solid fa-layer-group"></i> 2 piętra</span>
+                    <button class="przycisk_szczegoly"
+                        onclick="alert('Skontaktuj się ze sprzedawcą nieruchmości')">Zobacz szczegóły</button>
+                </div>
+            </div>
+
+
+        </div>
+
+            <div class="karta_nieruchomosci">
+
+
+                <div class="slider-container">
+                    <div class="zdjcia_nieruchomosci">
+                        <div class="mySlides fade aktywny">
+                            <img src="obrazki/dom2.1.jpg" alt="Widok 1">
+                        </div>
+                        <div class="mySlides fade">
+                            <img src="obrazki/dom2.2.jpg" alt="Widok 2">
+                        </div>
+                        <div class="mySlides fade">
+                            <img src="obrazki/dom2.3.jpg" alt="Widok 3">
+                        </div>
+                        <div class="mySlides fade">
+                            <img src="obrazki/dom2.4.jpg" alt="Widok 4">
+                        </div>
+
+                        <a class="prev" onclick="plusSlides(this, -1)">&#10094;</a>
+                        <a class="next" onclick="plusSlides(this, 1)">&#10095;</a>
+                    </div>
+                </div>
+            
+            <div class="zawartosc_karty">
+                <h3>Mieszkanie na start</h3>
+                <p>Przytulne, dwupokojowe mieszkanie w świetnej lokalizacji. Po generalnym remoncie, gotowe do wprowadzenia. Blisko uczelni i komunikacji miejskiej – doskonałe jako inwestycja pod wynajem</p>
+                <p class="cena">Cena: <strong> 250 000 PLN</strong></p>
+                <!-- tu dodać ikonki z liczbą pokoi i metrażem-->
+                <div class="ikonki">
+                    <span><i class="fa-solid fa-vector-square"></i> 47 m²</span>
+                    <span><i class="fa-solid fa-door-open"></i> 2 pokoje</span>
+                    <span><i class="fa-solid fa-layer-group"></i> 4 piętro</span>
+                    <button class="przycisk_szczegoly"
+                        onclick="alert('Skontaktuj się ze sprzedawcą nieruchmości')">Zobacz szczegóły</button>
+                </div>
+            </div>
+
+
+        </div>
+
+
+
+
+         <div class="karta_nieruchomosci">
+
+
+                <div class="slider-container">
+                    <div class="zdjcia_nieruchomosci">
+                        <div class="mySlides fade aktywny">
+                            <img src="obrazki/dom3.1.jpg" alt="Widok 1">
+                        </div>
+                        <div class="mySlides fade">
+                            <img src="obrazki/dom3.2.jpg" alt="Widok 2">
+                        </div>
+                        <div class="mySlides fade">
+                            <img src="obrazki/dom3.3.jpg" alt="Widok 3">
+                        </div>
+                        <div class="mySlides fade">
+                            <img src="obrazki/dom3.4.jpg" alt="Widok 4">
+                        </div>
+                        <div class="mySlides fade">
+                            <img src="obrazki/dom3.5.jpg" alt="Widok 5">
+                        </div>
+                        <div class="mySlides fade">
+                            <img src="obrazki/dom3.6.jpg" alt="Widok 6">
+                        </div>
+
+                        <a class="prev" onclick="plusSlides(this, -1)">&#10094;</a>
+                        <a class="next" onclick="plusSlides(this, 1)">&#10095;</a>
+                    </div>
+                </div>
+            
+            <div class="zawartosc_karty">
+                <h3>Uroczy Domek z Poddaszem</h3>
+                <p>Mały, klimatyczny dom z duszą. Sercem budynku jest przytulna kuchnia idealna do wspólnych posiłków. Na zaadaptowanym, drewnianym poddaszu znajdują się dwie urocze sypialnie.</p>
+                <p class="cena">Cena: <strong> 720 000 PLN</strong></p>
+                <!-- tu dodać ikonki z liczbą pokoi i metrażem-->
+                <div class="ikonki">
+                    <span><i class="fa-solid fa-vector-square"></i> 82 m²</span>
+                    <span><i class="fa-solid fa-door-open"></i> 4 pokoje</span>
+                    <span><i class="fa-solid fa-layer-group"></i> 2 piętra</span>
+                    <button class="przycisk_szczegoly"
+                        onclick="alert('Skontaktuj się ze sprzedawcą nieruchmości')">Zobacz szczegóły</button>
+                </div>
+            </div>
+
+
+        </div>
+
+
+
+
+         <div class="karta_nieruchomosci">
+
+
+                <div class="slider-container">
+                    <div class="zdjcia_nieruchomosci">
+                        <div class="mySlides fade aktywny">
+                            <img src="obrazki/dom4.1.jpg" alt="Widok 1">
+                        </div>
+                        <div class="mySlides fade">
+                            <img src="obrazki/dom4.2.jpg" alt="Widok 2">
+                        </div>
+                        <div class="mySlides fade">
+                            <img src="obrazki/dom4.3.jpg" alt="Widok 3">
+                        </div>
+                        <div class="mySlides fade">
+                            <img src="obrazki/dom4.4.jpg" alt="Widok 4">
+                        </div>
+                        <div class="mySlides fade">
+                            <img src="obrazki/dom4.5.jpg" alt="Widok 5">
+                        </div>
+                        <div class="mySlides fade">
+                            <img src="obrazki/dom4.6.jpg" alt="Widok 6">
+                        </div>
+                        <div class="mySlides fade">
+                            <img src="obrazki/dom4.7.jpg" alt="Widok 7">
+                        </div>
+                        <div class="mySlides fade">
+                            <img src="obrazki/dom4.8.jpg" alt="Widok 8">
+                        </div>
+
+                        <a class="prev" onclick="plusSlides(this, -1)">&#10094;</a>
+                        <a class="next" onclick="plusSlides(this, 1)">&#10095;</a>
+                    </div>
+                </div>
+            
+            <div class="zawartosc_karty">
+                <h3>Willa Słoneczna</h3>
+                <p>Imponujący dom z 8 pokojami, idealny dla rodziny wielopokoleniowej lub pod biuro. Wysoki standard wykończenia, panele fotowoltaiczne i pompa ciepła. Blisko lasu.</p>
+                <p class="cena">Cena: <strong> 1 200 000 PLN</strong></p>
+                <!-- tu dodać ikonki z liczbą pokoi i metrażem-->
+                <div class="ikonki">
+                    <span><i class="fa-solid fa-vector-square"></i> 180 m²</span>
+                    <span><i class="fa-solid fa-door-open"></i> 8 pokojów</span>
+                    <span><i class="fa-solid fa-layer-group"></i> 2 piętra</span>
+                    <button class="przycisk_szczegoly"
+                        onclick="alert('Skontaktuj się ze sprzedawcą nieruchmości')">Zobacz szczegóły</button>
+                </div>
+            </div>
+
+
+        </div>
+
+
+
+
+
+         <div class="karta_nieruchomosci">
+
+
+                <div class="slider-container">
+                    <div class="zdjcia_nieruchomosci">
+                        <div class="mySlides fade aktywny">
+                            <img src="obrazki/dom5.1.jpg" alt="Widok 1">
+                        </div>
+                        <div class="mySlides fade">
+                            <img src="obrazki/dom5.2.jpg" alt="Widok 2">
+                        </div>
+                        <div class="mySlides fade">
+                            <img src="obrazki/dom5.3.jpg" alt="Widok 3">
+                        </div>
+                        <div class="mySlides fade">
+                            <img src="obrazki/dom5.4.jpg" alt="Widok 4">
+                        </div>
+                        <div class="mySlides fade">
+                            <img src="obrazki/dom5.5.jpg" alt="Widok 5">
+                        </div>
+                        <div class="mySlides fade">
+                            <img src="obrazki/dom5.6.jpg" alt="Widok 6">
+                        </div>
+
+                        <a class="prev" onclick="plusSlides(this, -1)">&#10094;</a>
+                        <a class="next" onclick="plusSlides(this, 1)">&#10095;</a>
+                    </div>
+                </div>
+            
+            <div class="zawartosc_karty">
+                <h3>Loft w Stylu Nowojorskim</h3>
+                <p>Ogromna przestrzeń idealna dla 5-osobowej rodziny. Mieszkanie w klimacie nowojorskiej kamienicy – wysokie sufity, duże okna i cegła na ścianach. Komfort i styl w jednym.</p>
+                <p class="cena">Cena: <strong> 900 000 PLN</strong></p>
+                <!-- tu dodać ikonki z liczbą pokoi i metrażem-->
+                <div class="ikonki">
+                    <span><i class="fa-solid fa-vector-square"></i> 125 m²</span>
+                    <span><i class="fa-solid fa-door-open"></i> 5 pokojów</span>
+                    <span><i class="fa-solid fa-layer-group"></i> 4 piętro</span>
+                    <button class="przycisk_szczegoly"
+                        onclick="alert('Skontaktuj się ze sprzedawcą nieruchmości')">Zobacz szczegóły</button>
+                </div>
+            </div>
+
+
+        </div>
+
+
+
+         <div class="karta_nieruchomosci">
+
+
+                <div class="slider-container">
+                    <div class="zdjcia_nieruchomosci">
+                        <div class="mySlides fade aktywny">
+                            <img src="obrazki/dom6.1.jpg" alt="Widok 1">
+                        </div>
+                        <div class="mySlides fade">
+                            <img src="obrazki/dom6.2.jpg" alt="Widok 2">
+                        </div>
+                        <div class="mySlides fade">
+                            <img src="obrazki/dom6.3.jpg" alt="Widok 3">
+                        </div>
+                        <div class="mySlides fade">
+                            <img src="obrazki/dom6.4.jpg" alt="Widok 4">
+                        </div>
+                        <div class="mySlides fade">
+                            <img src="obrazki/dom6.5.jpg" alt="Widok 5">
+                        </div>
+
+                        <a class="prev" onclick="plusSlides(this, -1)">&#10094;</a>
+                        <a class="next" onclick="plusSlides(this, 1)">&#10095;</a>
+                    </div>
+                </div>
+            
+            <div class="zawartosc_karty">
+                <h3>Domek z duszą</h3>
+                <p>Uroczy, kompaktowy dom wolnostojący. Idealny dla osób szukających ucieczki od zgiełku miasta, ale z dobrym dojazdem. Drewniany taras i zadbany ogród z przeszkloną szklarnią.</p>
+                <p class="cena">Cena: <strong> 700 000 PLN</strong></p>
+                <!-- tu dodać ikonki z liczbą pokoi i metrażem-->
+                <div class="ikonki">
+                    <span><i class="fa-solid fa-vector-square"></i> 74 m²</span>
+                    <span><i class="fa-solid fa-door-open"></i> 4 pokoje</span>
+                    <span><i class="fa-solid fa-layer-group"></i> 2 piętra</span>
+                    <button class="przycisk_szczegoly"
+                        onclick="alert('Skontaktuj się ze sprzedawcą nieruchmości')">Zobacz szczegóły</button>
+                </div>
+            </div>
+
+
+        </div>
+        </div>
+    </main>
+
+   
+    <footer class="stopka">
+        <h3>Skontaktuj się z nami</h3>
+        <div class="dane">
+            <p><strong>Weronika Kusideł</strong><br>
+                nr. Indeksu: -----<br>
+                Informatyka ekonomiczna: II rok gr. II <br>
+                Projektowanie serwisów internetowych<br>
+                Używna przeglądarka: Chrome Wersja 143.0.7499.170 (Oficjalna wersja) (64-bitowa)
+            </p>
+            <a href="dokumentacja-projektowa.pdf" target="_blank">Pobierz specyfikację projektową</a>
+
+
+        </div>
+    </footer>
+
+</body>
+
+</html>

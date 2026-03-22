@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <title>Mój profil</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="../image/x-icon" href="../obrazki/ikona.png">
+    <link rel="stylesheet" href="../style/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script src="sktypty/skrytpy.js"></script>
+
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="index_back.html" class="menu">Edytuj posty</a>
+            <a href="uzytkownicy.html" class="menu">Użytkownicy</a>
+            <a href="statystyki.html" class="menu">Statystyki</a>
+            <a href="edycja_profilu.html" class="menu">Mój profil</a>
+            <a href="../index.html" class="menu">Wyloguj się</a>
+        </nav>
+    </header>
+    <main>
+        
+        <div class="moj-profil">
+            <h1> Mój profil</h1>
+            <div class="blok-moj-profil">
+
+                <div class="edycja-zdjecia-profilowego">
+                    <label for="zmiana-zdjecia">
+                        <i class="fa fa-camera"></i>
+                        <span>Zmień zdjęcie profilowe</span>
+                    </label>
+                    <input type="file" id="zmiana-zdjecia" accept="image/*" style="display: none;">
+                    <img src="../obrazki/profme.png" alt="zdj porfilowe 4" width="10%" height="10%" id="zdjecie-profilowe">
+                </div>
+                <form action="#" method="get">
+                    <label for="imie-uzytkownika">Imię:</label>
+                    <input type="text" id="imie-uzytkownika" value="Weronika">
+
+                    <label for="nazwisko-uzytkownika">Nazwisko:</label>
+                    <input type="text" id="nazwisko-uzytkownika" value="Kusideł">
+
+                    <label for="email-uzytkownika">Email:</label>
+                    <input type="email" id="email-uzytkownika" value="Ul0292840@uni.lodz.edu.pl">
+
+                    <label for="numer-tel-uzytkownika">Numer telefonu:</label>
+                    <input type="tel" id="numer-tel-uzytkownika" value="555666777">
+
+                    <label for="haslo-uztykowniak">Hasło:</label>
+                    <input type="password" id="haslo-uztykowniak" value="1234">
+
+                    <label for="opis-profilowy">Opis profilowy:</label>
+                    <textarea id="opis-profilowy">Cześć! Nazywam się Weronika Kusideł i jestem studentką Informatyki Ekonomicznej na II roku. Interesuję się projektowaniem stron internetowych oraz nowymi technologiami. W wolnym czasie lubię czytać książki i podróżować.</textarea>
+                    
+                    <button type="submit">Zapisz zmiany</button>
+                </form>
+            </div>
+            <div class="przyciski-moj-profil">
+                <button id="wyloguj" onclick="window.location.href='../index.html'">Wyloguj się</button>
+            </div>
+        </div>
+    </main>
+    <footer class="stopka">
+        <h3>Skontaktuj się z nami</h3>
+        <div class="dane">
+            <p><strong>Weronika Kusideł</strong><br>
+                nr. Indeksu: -----<br>
+                Informatyka ekonomiczna: II rok gr. II <br>
+                Projektowanie serwisów internetowych<br>
+                Używna przeglądarka: Chrome Wersja 143.0.7499.170 (Oficjalna wersja) (64-bitowa)
+            </p>
+            <a href="dokumentacja-projektowa.pdf" target="_blank" >Pobierz specyfikację projektową</a>
+
+
+        </div>
+    </footer>
+
+
+</body>
+
+</html>

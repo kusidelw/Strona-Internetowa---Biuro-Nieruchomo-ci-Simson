@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <title>Logowanie</title><!--nie zalogowany-->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="obrazki/ikona.png">
+    <link rel="stylesheet" href="style/style.css">
+    <script src="skrytpy.js"></script>
+
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="menu">Przeglądaj nieruchomości</a>
+            <a href="strona1.html" class="menu">Porady</a>
+            <a href="strona2.html" class="menu">Kontakt</a>
+            <a href="strona3.html" class="menu">Zaloguj się</a>
+        </nav>
+
+        <h1>Biuro nieruchomości Simson</h1>
+    </header>
+    <main id="logowanie-main">
+        <div class="logowanie">
+            <h2>Zaloguj się</h2>
+            <form action="backend/index_back.html" method="get">
+                <div class="login">
+                    <label for="login">Login: </label>
+                    <input id="login" name="login" type="email" spellcheck="false" placeholder="wk@email.com" required>
+                </div>
+                <div class="haslo">
+                    <label for="haslo">Hasło: </label>
+                    <input id="haslo" name="haslo" type="password" spellcheck="false" placeholder="1234" required>
+                </div>
+                <div class="zaloguj">
+                    <input type="submit" value="Zaloguj się">
+                </div>
+            </form>
+        </div>
+    </main>
+</body>
+
+</html>
